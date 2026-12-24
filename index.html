@@ -82,7 +82,7 @@ nav .btn{min-height:44px;padding:6px 18px;color:#fff}
 .marq .wm{font-family:"Agnadeen",sans-serif;font-weight:700;font-size:30px;color:#0f2a4d}
 .marq img{max-height:72px;max-width:100%;object-fit:contain}
 
-@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes mq{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 @media(prefers-reduced-motion:reduce){.marq{overflow-x:auto}.marq .track{animation:none}}
 .cat{margin:36px 0 0;font-size:24px}
 .real{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:22px;margin-top:18px}
@@ -123,10 +123,15 @@ nav .btn{min-height:44px;padding:6px 18px;color:#fff}
 @keyframes spin{to{transform:rotate(360deg)}}
 .fs li.act .c{border-color:#4B9EF4;color:var(--ink)}.fs li.act .sp{opacity:1}
 .fs li.done .c{background:#2B73D8;border-color:#2B73D8;color:#fff}.fs .n{transition:opacity .2s .3s}.fs li.done .n{opacity:0}.fs li.done .ck{stroke-dashoffset:0}
+.fs li:last-child.done .c{background:#16a34a;border-color:#16a34a;animation:cpop .6s cubic-bezier(.3,1.6,.5,1)}
+.fs li:last-child.done .c::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:2px solid #4ade80;animation:cring .9s ease-out forwards;pointer-events:none}
+@keyframes cpop{0%{transform:scale(.8)}60%{transform:scale(1.22)}100%{transform:scale(1)}}
+@keyframes cring{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(2.2)}}
+.pill.ok{background:#16a34a;border-color:#16a34a}
 .fs .lb{margin-top:10px;font-size:13px;color:var(--mute);transition:color .3s}.fs li.act .lb,.fs li.done .lb{color:var(--ink)}
 .fs li:not(:last-child)::before,.fs li:not(:last-child)::after{content:"";position:absolute;top:21px;height:3px;border-radius:2px;inset-inline-start:calc(50% + 28px);width:calc(100% - 56px)}
 .fs li::before{background:var(--line)}
-.fs li::after{background:#2B73D8;transform:scaleX(0);transform-origin:100% 50%;transition:transform .6s ease}
+.fs li::after{background:#2B73D8;transform:scaleX(0);transform-origin:100% 50%;transition:transform .45s ease}
 .fs li.done::after{transform:scaleX(1)}
 .fp{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:18px 20px;height:218px;position:relative;overflow:hidden}
 .pn{position:absolute;inset:18px 20px;opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s;pointer-events:none}
@@ -398,7 +403,6 @@ header.hero{margin:12px clamp(8px,1.2vw,18px) 0;border-radius:clamp(26px,3.2vw,4
 
 <section class="band contact sky" id="contact"><div class="in">
   <div>
-    <span class="logo"><svg viewBox="-427.5 -4 555.4 122.7" direction="ltr" role="img" aria-label="شعار عبدالله للتسويق الرقمي"><text x="1.23" y="49.35" text-anchor="end" font-family="Agnadeen" font-weight="700" font-size="40" fill="#fff">عبدالله للتسويق الرقمي</text><text x="0.52" y="93.35" text-anchor="end" font-family="Agnadeen" font-weight="400" font-size="28.38" fill="#fff">ABDULLAH DIGITAL MARKETING</text><line x1="24" y1="0" x2="24" y2="114.70" stroke="#ffffff66" stroke-width="1.6"></line><svg x="48.00" y="0.00" width="75.92" height="114.70" viewBox="8 25.75 69 104.25" overflow="hidden"><clipPath id="p3"><text x="60" y="118" text-anchor="middle" font-family="Aref Ruqaa" font-weight="700" font-size="150">ع</text></clipPath><mask id="mp3" maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="130"><g clip-path="url(#p3)"><rect x="0" y="0" width="120" height="130" fill="#fff"></rect><g transform="rotate(-35 60 65)"><rect x="-80" y="-40.00" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="-27.00" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="-15.82" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="-6.21" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="2.06" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="9.17" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="15.29" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="20.55" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="25.07" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="28.96" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="32.31" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="35.18" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="37.78" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="40.38" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="42.98" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="45.58" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="48.18" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="50.78" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="53.38" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="55.98" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="58.58" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="61.18" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="63.78" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="66.38" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="68.98" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="73.23" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="76.73" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="81.33" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="87.23" width="280" height="1.6" fill="#000"></rect><rect x="-80" y="94.63" width="280" height="1.6" fill="#000"></rect></g></g></mask><rect x="0" y="0" width="120" height="130" fill="#fff" mask="url(#mp3)"/></svg></svg></span>
     <h2>لنبدأ مشروعك معًا</h2>
     <div class="lic"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#8ec8fb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.500-3 8-7 10-4-2-7-5.500-7-10V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg><div><small>وثيقة العمل الحر</small><b>FL-659730623</b></div></div>
     <p>أرسل إلينا اسم نشاطك عبر واتساب، وسنراجع حضوره الحالي على خرائط Google ومنصات التواصل الاجتماعي مجانًا، ونحدد لك ما ينقصه بدقة.</p>
@@ -460,7 +464,7 @@ function setK(k){
  pns.forEach((p,i)=>{p.classList.toggle('on',i===cur);const st=p.querySelector('.st');const ok=i<k||k===4;st.textContent=ok?'تم ✓':'جارٍ التنفيذ…';st.classList.toggle('ok',ok)});
  pill.textContent=k===4?'اكتملت الرحلة ✓':'الخطوة '+steps[k][0]+' من ٤';pill.classList.toggle('ok',k===4);
 }
-const dur=[1500,1500,1500,1500,2200];let k=0,timer=null;
+const dur=[1100,1100,1100,1100,2200];let k=0,timer=null;
 function tick(){setK(k);timer=setTimeout(()=>{k=(k+1)%5;if(k===0){lis.forEach(l=>l.classList.remove('done','act'));timer=setTimeout(tick,500)}else tick()},dur[k])}
 if(matchMedia('(prefers-reduced-motion:reduce)').matches){setK(4)}
 else{setK(0);lis.forEach(l=>l.classList.remove('act'));const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){io.disconnect();k=0;tick()}},{threshold:.35});io.observe(fl)}
